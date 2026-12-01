@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile | John Patrick C. Ballesil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="home">
+        <h1>John Patrick C. Ballesil</h1>
+        <p>BS Information Technology Student | Aspiring Front-End Web Developer</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <img src="images/profile.jpg" alt="Portrait photo of John Patrick C. Ballesil wearing glasses, a white dress shirt, a dark tie, and a dark suit jacket">
+                <p>
+                    Hello! I am an Information Technology student passionate about building accessible, responsive, and user-friendly websites. I enjoy turning design concepts into clean HTML and CSS code while continuously learning modern web standards.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <ul class="skills-list">
+                <li>HTML5 Semantic Markup</li>
+                <li>CSS3 &amp; Flexbox Layouts</li>
+                <li>Responsive Web Design</li>
+                <li>Git &amp; GitHub Version Control</li>
+                <li>VS Code &amp; Emmet Productivity</li>
+                <li>Basic JavaScript Fundamentals</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="card-container">
+                <article class="card">
+                    <h3>Personal Portfolio v1</h3>
+                    <p>A semantic single-page personal website built from scratch using clean HTML5 structure and external CSS styling.</p>
+                    <a href="#projects" class="project-link">View Project</a>
+                </article>
+
+                <article class="card">
+                    <h3>CSS Box Model Showcase</h3>
+                    <p>An interactive layout demonstrating margins, borders, padding, and content sizing across different screen viewports.</p>
+                    <a href="#projects" class="project-link">View Project</a>
+                </article>
+
+                <article class="card">
+                    <h3>Responsive Flexbox Gallery</h3>
+                    <p>A multi-card responsive grid utilizing Flexbox wrapping, alignment properties, and mobile media queries.</p>
+                    <a href="#projects" class="project-link">View Project</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="post" class="contact-form">
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="full-name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Project inquiry or message">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 John Patrick C. Ballesil. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
